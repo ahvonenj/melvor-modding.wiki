@@ -1,5 +1,3 @@
-# Game Data and Entity IDs
-
 So where does all the game data actually come from? How does the game know how much Dragon Javelin costs or how much a Shark heals? The answers lie in the following `.json` files:
 
 https://melvoridle.com/assets/schema/gameData.json  
