@@ -1,4 +1,4 @@
-## NamespaceRegistry - Melvor Idle Data and Iterables
+# NamespaceRegistry - Melvor Idle Data and Iterables
 
 You might be wondering why writing something like `game.monsters` into the console window does not actually give any sensible results about the monsters of the game, but instead you are greeted with this `NamespaceRegistry`-object.
 
