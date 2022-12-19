@@ -1,5 +1,3 @@
-# APIs
-
 Most MI APIs can be found under the `game` global object, while `window` contains mostly static data, such as
 `AmmoTypeID` or more global / general statistics, such as `FiremakingStats`.
 
